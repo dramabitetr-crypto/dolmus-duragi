@@ -9,7 +9,8 @@
 :root{--gece:#2B2D42;--gece2:#363950;--asfalt:#3A3D4A;--kaldirim:#B9B3A6;--sari:#F7C21B;--sari2:#C99400;--krem:#FFF8EB;--kirmizi:#E63946;--soluk:#B8BCD0}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 html,body{margin:0;height:100%;background:var(--gece);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden;touch-action:manipulation}
-.ekran{position:fixed;inset:0;display:none;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.ekran{position:fixed;inset:0 0 var(--reklam,0px) 0;display:none;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+html.reklamli .ekran{padding-bottom:0}
 .ekran.acik{display:flex}
 .btn{border:0;border-radius:16px;font-weight:800;font-size:20px;padding:16px 28px;background:var(--sari);color:#222;box-shadow:0 5px 0 var(--sari2);position:relative}
 .btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--sari2)}
@@ -76,7 +77,7 @@ html,body{margin:0;height:100%;background:var(--gece);color:#fff;font-family:sys
 .alt{display:flex;justify-content:center;gap:8px;padding:10px 10px 14px}
 .yardim{color:var(--sari);font-weight:700;font-size:14px;text-align:center;padding:0 16px;min-height:20px;margin:4px 0 8px}
 /* PENCERE */
-.perde{position:fixed;inset:0;background:rgba(10,10,25,.65);display:none;align-items:center;justify-content:center;z-index:10;padding:20px}
+.perde{position:fixed;inset:0 0 var(--reklam,0px) 0;background:rgba(10,10,25,.65);display:none;align-items:center;justify-content:center;z-index:10;padding:20px}
 .perde.acik{display:flex}
 .pencere{background:var(--krem);color:#222;border-radius:24px;padding:22px 18px;width:100%;max-width:360px;text-align:center;animation:gel .25s ease-out;max-height:90vh;overflow:auto}
 @keyframes gel{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
@@ -162,6 +163,7 @@ html,body{margin:0;height:100%;background:var(--gece);color:#fff;font-family:sys
 
 <script src="uretici.js"></script>
 <script src="cizim.js"></script>
+<script src="reklam.js"></script>
 <script>
 "use strict";
 /* ========== AYARLAR ========== */
@@ -438,7 +440,7 @@ function kazandi(){
     <p>+${kazanc} 🪙 kazandın${ilkKez&&seriBonus?`<br>🔥 ${K.seri} seri bonusu dahil (+${seriBonus})`:""}${yildiz<3?`<br><small>Hiç çarpmadan bitirirsen 3 yıldız</small>`:""}${!ilkKez?"<br><small>Tekrar oynanan durak</small>":""}</p>
     <button class="btn" id="sonraki">Sonraki durak ▶</button>
     <button class="btn gri" id="evDon">Ana ekran</button>`);
-  $("#sonraki").onclick=()=>bolumBaslat(ilkKez?O.n+1:K.bolum);
+  $("#sonraki").onclick=()=>{ const s=ilkKez?O.n+1:K.bolum; reklamGecis(()=>bolumBaslat(s)); };
   $("#evDon").onclick=()=>{ pencereKapat(); history.back(); };
 }
 function kaybetti(){
