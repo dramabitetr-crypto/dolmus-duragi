@@ -124,6 +124,7 @@ html.reklamli .ekran{padding-bottom:0}
     <button class="btn gri" id="haritaBtn">🗺️ Duraklar</button>
     <button class="btn gri" id="hediyeBtn">🎁 Günlük hediye</button>
     <button class="btn gri" id="ayarBtn">⚙️ Ayarlar</button>
+    <button class="btn gri" id="digerBtn">📱 Diğer uygulamalarımız</button>
   </div>
 </section>
 
@@ -164,6 +165,7 @@ html.reklamli .ekran{padding-bottom:0}
 <script src="uretici.js"></script>
 <script src="cizim.js"></script>
 <script src="reklam.js"></script>
+<script src="diger.js"></script>
 <script>
 "use strict";
 /* ========== AYARLAR ========== */
@@ -524,6 +526,11 @@ function nasilPencere(){
   $("#kapat").onclick=pencereKapat;
 }
 
+function digerPencere(){
+  pencereAc(`<h2>📱 Diğer uygulamalarımız</h2>${digerUygulamalar("tv.dukkan.dolmusduragi")}<button class="btn" id="kapat">Kapat</button>`);
+  $("#kapat").onclick=pencereKapat;
+}
+
 /* ========== ANA EKRAN ========== */
 function anaEkran(){
   O=null; ekran("ana");
@@ -539,6 +546,7 @@ $("#oyna").onclick=()=>bolumBaslat(K.bolum);
 $("#haritaBtn").onclick=haritaAc;
 $("#hediyeBtn").onclick=gunlukPencere;
 $("#ayarBtn").onclick=ayarPencere;
+$("#digerBtn").onclick=digerPencere;
 document.querySelectorAll("[data-geri]").forEach(b=>b.onclick=()=>history.back());
 $("#yenidenBtn").onclick=()=>{ if(O) bolumBaslat(O.n); };
 $("#ipucuBtn").onclick=ipucu;
