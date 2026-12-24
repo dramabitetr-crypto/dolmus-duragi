@@ -1,0 +1,27 @@
+cihaz sdk_gphone_x86_64 11 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 83.0.4103.106)
+Starting: Intent { cmp=tv.dukkan.dolmusduragi/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.dolmusduragi/.MainActivity TotalTime: 3014 WaitTime: 3521 Complete 
+web alanı [0,145,1080,2072]
+ekran [393,751,2.75,"en","Chrome/83.0.4103.106","Baloo 2:unloaded,Baloo 2:loaded,Baloo 2:unloaded,Baloo 2:loaded"]
+reklam boyu  ödüllü hazır false
+hız [2,"kare/sn"]
+bolum1 [{"ucgen":61474,"cagri":21,"doku":4,"geo":21},3,12]
+durum çubuğu 0 [851,751,751,0]
+dokunuş [286.7619255811906,362.6189728320886,2.75,2,3] → kalan 2
+dokunuş [136.0966613816881,393.044807470008,2.75,0,2] → kalan 1
+dokunuş [165.5783409132872,476.11726516172536,2.75,1,1] → kalan 0
+dokunuş sayısı 3
+bitti mi [true,2,115]
+bolum6 [{"ucgen":109414,"cagri":31,"doku":6,"geo":23},10,40]
+bolum14 [{"ucgen":151026,"cagri":37,"doku":6,"geo":27},16,62]
+bolum33 [{"ucgen":176262,"cagri":50,"doku":6,"geo":30},29,100]
+bolum70 [{"ucgen":163744,"cagri":55,"doku":7,"geo":35},26,86]
+ödüllü hazır true
+ödüllü kapandı 10
+peron 5 → 6
+tam ekran kapandı 10
+devam sayısı 2
+çökme 0 0
+konsol ["Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null","Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null"]
+bellek TOTAL   195322   139236    41196        0   195322    94404    67479    22144
+süre 344130
