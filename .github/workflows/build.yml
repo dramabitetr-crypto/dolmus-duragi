@@ -45,6 +45,7 @@ jobs:
 
       - name: Uygulama simgesi ve açılış ekranı
         run: |
+          find android/app/src/main/res -name 'splash.png' -delete
           cp -r android-ek/res/. android/app/src/main/res/
           ls android/app/src/main/res/mipmap-xxxhdpi/ android/app/src/main/res/mipmap-anydpi-v26/
 
