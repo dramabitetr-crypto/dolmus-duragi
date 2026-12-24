@@ -1,7 +1,7 @@
 /* Diğer uygulamalarımız
    Dükkan TV'nin Play Store'daki öbür uygulamalarını listeler; açık olan uygulama kendini listeden çıkarır.
    Yeni uygulama YAYINA GİRİNCE aşağıya bir satır, uygulama/ klasörüne bir simge ekle. (Kapalı testteki uygulama eklenmez.)
-   "yalniz: ['tr']" olan uygulama sadece Türkçe açılan telefonlarda görünür.
+   "yalniz: [...]" olan uygulama sadece o dillerde açılan telefonlarda görünür.
    "Tümünü gör" geliştirici sayfasını açar; orada yeni uygulamalar kendiliğinden çıkar.
    İnternetten hiçbir şey indirmez, hiçbir bilgi toplamaz. */
 (function () {
@@ -9,7 +9,7 @@
   const LISTE = [
     { id: "tv.dukkan.dolmusduragi", simge: "uygulama/dolmus-duragi.png", ad: { en: "Dolmus Jam: Bus Puzzle 3D", tr: "Dolmuş Durağı" }, not: { en: "Fill the cars, clear the stop", tr: "Yolcuları doğru dolmuşa bindir, durağı boşalt" } },
     { id: "tv.dukkan.akilvarmi", simge: "uygulama/akil-var-mi.png", ad: { en: "Got Brains? Tricky Stories", tr: "Akıl Var Mı?" }, not: { en: "Funny puzzles with a twist", tr: "Ters köşe hikâyeli zekâ bulmacaları" } },
-    { id: "tv.dukkan.borckaza", simge: "uygulama/ezan-defteri.png", yalniz: ["tr"], ad: { tr: "Ezan Vakti, Kaza, Borç Defteri" }, not: { tr: "Ezan vakitleri, zikirmatik, kaza ve borç takibi" } }
+    { id: "tv.dukkan.borckaza", simge: "uygulama/ezan-defteri.png", yalniz: ["tr", "en", "ar", "id", "fr", "ru", "hi"], ad: { tr: "Ezan Vakti, Kaza, Borç Defteri", en: "Prayer Times, Qibla & Qada", ar: "مواقيت الصلاة والقبلة والقضاء", id: "Jadwal Sholat, Kiblat & Qada", fr: "Heures de Prière, Qibla, Qada", ru: "Время намаза, Кибла, Каза" }, not: { tr: "Ezan vakitleri, zikirmatik, kaza ve borç takibi", en: "Prayer countdown on your home screen", ar: "عدّ تنازلي للصلاة على شاشتك الرئيسية", id: "Hitung mundur sholat di layar utama", fr: "Compte à rebours sur l'écran d'accueil", ru: "Отсчёт до намаза на главном экране" } }
   ];
   const MAGAZA = "https://play.google.com/store/apps/details?id=", TUMU = "https://play.google.com/store/apps/developer?id=D%C3%BCkkan+TV";
   const AC = { tr: "Aç", en: "Get", es: "Ver", pt: "Ver", fr: "Voir", de: "Öffnen", it: "Apri", ru: "Открыть", ar: "فتح", id: "Buka", vi: "Mở", hi: "खोलें", ja: "開く", ko: "열기" };
