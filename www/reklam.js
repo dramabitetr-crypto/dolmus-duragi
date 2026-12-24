@@ -9,7 +9,7 @@
   const KIMLIK = {
     banner: "ca-app-pub-5951496006096955/5821448408",
     gecis: "ca-app-pub-5951496006096955/6404114366",
-    odullu: ""
+    odullu: "ca-app-pub-5951496006096955/4625525034"
   };
   const ILK_BOLUM = 4, BOLUM_ARASI = 2, SURE_MS = 90000;
   const P = (window.Capacitor && window.Capacitor.Plugins) || {}, AdMob = P.AdMob;
