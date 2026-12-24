@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#2f6fd6">
+<link rel="icon" href="data:,">
 <title>Dolmuş Durağı</title>
 <style>
 @font-face{font-family:"Baloo 2";font-weight:600;src:url(yazi/baloo-2-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113}
@@ -40,7 +41,10 @@ svg{display:block}
 #ana{align-items:center;padding:calc(var(--ust) + 10px) 14px calc(var(--alt) + 18px);background:linear-gradient(rgba(70,150,255,.3),rgba(70,150,255,0) 34%,rgba(30,60,140,0) 60%,rgba(24,50,120,.42))}
 .anaUst{width:100%;display:flex;justify-content:space-between;align-items:center}
 .logo{margin-top:min(3.4vh,26px);text-align:center;font-weight:800;line-height:.82;transform:rotate(-3deg);filter:drop-shadow(0 7px 0 rgba(28,44,96,.35))}
-.logo span{display:block;color:#fff;-webkit-text-stroke:11px #26324f;paint-order:stroke fill;letter-spacing:.5px}
+/* Kenar çizgisi ayrı katmanda: eski telefonlarda (Chrome 123 öncesi) yazının üstünü örtmesin */
+.logo span{display:block;position:relative;z-index:0;color:#fff;letter-spacing:.5px}
+.logo span::before{content:attr(data-y);position:absolute;left:0;right:0;top:0;z-index:-1;color:#26324f;-webkit-text-stroke:11px #26324f}
+.cubukGolge{position:fixed;left:0;right:0;top:0;height:calc(var(--ust)*1.5);background:linear-gradient(rgba(20,32,70,.55),rgba(20,32,70,0));pointer-events:none;z-index:14}
 .logo .l1{font-size:min(17.5vw,82px)}
 .logo .l2{font-size:min(17.5vw,82px);color:#ffd22e;margin-top:-1px}
 #oyna{min-width:min(74vw,320px);min-height:72px;font-size:30px;border-radius:26px;animation:nabiz 1.7s ease-in-out infinite}
@@ -117,7 +121,8 @@ svg{display:block}
 .rtl .serit,.rtl #duyuru,.rtl .bolge h2,.rtl .ic,.rtl .nasil,.rtl .satir,.rtl #yardim,.rtl .toast{direction:rtl}
 #toast{position:fixed;left:50%;top:26%;transform:translate(-50%,-10px) scale(.94);max-width:88vw;background:rgba(24,34,66,.92);color:#fff;padding:10px 18px;border-radius:20px;font-size:16.5px;line-height:1.2;text-align:center;opacity:0;transition:.2s;pointer-events:none;z-index:40}
 #toast.goster{opacity:1;transform:translate(-50%,0)}
-#duyuru{position:fixed;left:0;right:0;top:34%;text-align:center;font-weight:800;font-size:46px;color:#fff;-webkit-text-stroke:9px #26324f;paint-order:stroke fill;pointer-events:none;z-index:15;opacity:0}
+#duyuru{position:fixed;left:0;right:0;top:34%;text-align:center;font-weight:800;font-size:46px;color:#fff;pointer-events:none;z-index:15;opacity:0}
+#duyuru::before{content:attr(data-y);position:absolute;left:0;right:0;top:0;z-index:-1;color:#26324f;-webkit-text-stroke:9px #26324f}
 #duyuru.goster{animation:duy 1.25s ease-out}
 @keyframes duy{0%{opacity:0;transform:scale(.5)}14%{opacity:1;transform:scale(1.08)}24%{transform:scale(1)}78%{opacity:1}100%{opacity:0;transform:scale(1) translateY(-16px)}}
 .konfeti{position:fixed;top:-14px;width:10px;height:15px;z-index:25;pointer-events:none;animation:dus linear forwards}
@@ -153,6 +158,7 @@ svg{display:block}
   <div class="liste" id="durakListe"></div>
 </section>
 
+<div class="cubukGolge"></div>
 <div id="duyuru"></div>
 <div id="perde"><div class="pencere" id="pencere"></div></div>
 <div id="toast" class="toast"></div>

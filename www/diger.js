@@ -8,7 +8,7 @@
   "use strict";
   const LISTE = [
     { id: "tv.dukkan.dolmusduragi", simge: "uygulama/dolmus-duragi.png", ad: { en: "Dolmus Jam: Bus Puzzle 3D", tr: "Dolmuş Durağı" }, not: { en: "Fill the cars, clear the stop", tr: "Yolcuları doğru dolmuşa bindir, durağı boşalt" } },
-    { id: "tv.dukkan.akilvarmi", simge: "uygulama/akil-var-mi.png", yalniz: ["tr"], ad: { tr: "Akıl Var Mı?" }, not: { tr: "Ters köşe hikâyeli zekâ bulmacaları" } },
+    { id: "tv.dukkan.akilvarmi", simge: "uygulama/akil-var-mi.png", ad: { en: "Got Brains? Tricky Stories", tr: "Akıl Var Mı?" }, not: { en: "Funny puzzles with a twist", tr: "Ters köşe hikâyeli zekâ bulmacaları" } },
     { id: "tv.dukkan.borckaza", simge: "uygulama/ezan-defteri.png", yalniz: ["tr"], ad: { tr: "Ezan Vakti, Kaza, Borç Defteri" }, not: { tr: "Ezan vakitleri, zikirmatik, kaza ve borç takibi" } }
   ];
   const MAGAZA = "https://play.google.com/store/apps/details?id=", TUMU = "https://play.google.com/store/apps/developer?id=D%C3%BCkkan+TV";

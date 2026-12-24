@@ -49,6 +49,12 @@ jobs:
           cp -r android-ek/res/. android/app/src/main/res/
           ls android/app/src/main/res/mipmap-xxxhdpi/ android/app/src/main/res/mipmap-anydpi-v26/
 
+      - name: Çubuk rengi
+        run: |
+          S=android/app/src/main/res/values/styles.xml
+          sed -i 's#<item name="android:background">@null</item>#&\n        <item name="android:windowBackground">@color/cubuk</item>#' $S
+          grep -A1 '@null' $S | grep -q 'windowBackground">@color/cubuk'
+
       - name: Dik ekran ve titreşim ayarı
         run: |
           M=android/app/src/main/AndroidManifest.xml

@@ -46,7 +46,7 @@
 
   /* ========== YARDIMCI ========== */
   function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("goster"); clearTimeout(t._z); t._z = setTimeout(() => t.classList.remove("goster"), 1900); }
-  function duyuru(m) { const d = $("#duyuru"); d.textContent = m; d.classList.remove("goster"); void d.offsetWidth; d.classList.add("goster"); }
+  function duyuru(m) { const d = $("#duyuru"); d.textContent = m; d.dataset.y = m; d.classList.remove("goster"); void d.offsetWidth; d.classList.add("goster"); }
   let aktif = "ana";
   function ekran(ad) { aktif = ad; document.querySelectorAll(".kat").forEach((e) => e.classList.toggle("acik", e.id === ad)); }
   function git(ad) { if (aktif === "ana" && ad !== "ana") history.pushState({ e: ad }, ""); ekran(ad); }
@@ -198,7 +198,7 @@
   }
   function demoDur() { if (demo) demo.canli = false; demo = null; }
   function anaYaz() {
-    $(".logo .l1").textContent = T("logo1"); $(".logo .l2").textContent = T("logo2"); const u = Math.max(T("logo1").length, T("logo2").length); document.querySelectorAll(".logo span").forEach((s) => (s.style.fontSize = u > 6 ? "min(15.5vw,74px)" : ""));
+    for (const i of [1, 2]) { const l = $(".logo .l" + i); l.textContent = l.dataset.y = T("logo" + i); } const u = Math.max(T("logo1").length, T("logo2").length); document.querySelectorAll(".logo span").forEach((s) => (s.style.fontSize = u > 6 ? "min(15.5vw,74px)" : ""));
     $("#oyna").innerHTML = `${ik("oynat", 30)} ${T("oyna")} <small>${T("seviye")} ${K.bolum}</small>`; $("#anaJeton").innerHTML = `${ik("jeton", 26)}<span>${K.jeton}</span>${videoVar() ? `<span class="arti">${ik("arti", 14)}</span>` : ""}`; $("#anaSeri").innerHTML = `${ik("ates", 26)}<span>${K.seri || 0}</span>`;
     const kr = (id, i, ad, s) => { const uz = Math.max(...ad.split(/\s/).map((k) => k.length)); $(id).innerHTML = `${ik(i, 34)}<span${uz > 10 ? ` style="font-size:${Math.max(9.5, 12.5 - (uz - 10) * 0.8)}px"` : ""}>${ad}</span>${s ? `<span class="sayac">${s}</span>` : ""}`; }; kr("#haritaBtn", "harita", T("harita")); kr("#hediyeBtn", "hediye", T("hediye"), gunlukDurum().al ? "!" : ""); kr("#ayarBtn", "ayar", T("ayar")); kr("#digerBtn", "oyunlar", T("diger")); $("#evBtn").innerHTML = ik("ev", 28); $("#haritaGeri").innerHTML = ik("geri", 28);
   }
