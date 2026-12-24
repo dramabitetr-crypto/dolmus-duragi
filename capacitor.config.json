@@ -1,6 +1,13 @@
 {
   "appId": "tv.dukkan.dolmusduragi",
-  "appName": "Dolmuş Durağı",
+  "appName": "Dolmus Jam",
   "webDir": "www",
-  "backgroundColor": "#2B2D42"
+  "backgroundColor": "#8FD3FF",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover",
+      "style": "LIGHT"
+    }
+  }
 }
