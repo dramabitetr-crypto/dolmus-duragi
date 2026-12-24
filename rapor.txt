@@ -1,0 +1,27 @@
+cihaz sdk_gphone64_x86_64 16 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Starting: Intent { cmp=tv.dukkan.dolmusduragi/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.dolmusduragi/.MainActivity TotalTime: 4771 WaitTime: 4777 Complete 
+web alanı [0,0,0,0]
+ekran [393,778,2.75,"en","Chrome/133.0.6943.137","Baloo 2:unloaded,Baloo 2:unloaded,Baloo 2:unloaded,Baloo 2:loaded"]
+reklam boyu  ödüllü hazır false
+hız [3,"kare/sn"]
+bolum1 [{"ucgen":61474,"cagri":21,"doku":4,"geo":21},3,12]
+durum çubuğu 136 [851,778,778,0]
+dokunuş [288.188537833907,411.9635885784919,2.75,2,3] → kalan 2
+dokunuş [135.2542495096342,443.4304128690059,2.75,0,2] → kalan 1
+dokunuş [165.3161398560203,531.765455866022,2.75,1,1] → kalan 0
+dokunuş sayısı 3
+bitti mi [true,2,115]
+bolum6 [{"ucgen":109414,"cagri":31,"doku":6,"geo":23},10,40]
+bolum14 [{"ucgen":151026,"cagri":37,"doku":6,"geo":27},16,62]
+bolum33 [{"ucgen":176262,"cagri":50,"doku":6,"geo":30},29,100]
+bolum70 [{"ucgen":163744,"cagri":55,"doku":7,"geo":35},26,86]
+ödüllü hazır true
+ödüllü kapandı 10
+peron 5 → 6
+tam ekran kapandı 10
+devam sayısı 2
+çökme 0 3
+konsol []
+bellek TOTAL   158585    67148    21772    34172   267612    65781    44522    17301
+süre 388597
