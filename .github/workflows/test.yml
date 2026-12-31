@@ -11,7 +11,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [33, 34]
+        api: [34]
+        paket: [DENEME-kucuk, DolmusDuragi]
     steps:
       - uses: actions/checkout@v4
       - name: Hızlandırma
@@ -22,7 +23,7 @@ jobs:
       - name: Uygulama ve araçlar
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          gh release download v23 -R ${{ github.repository }} -p 'DENEME-*.apk' -O uygulama.apk
+          gh release download v23 -R ${{ github.repository }} -p '${{ matrix.paket }}*.apk' -O uygulama.apk
           npm i --no-save playwright@1.49 2>&1 | tail -1
       - uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -50,5 +51,5 @@ jobs:
           PY
           ls -la; touch logcat.txt
           tail -c 300000 logcat.txt > l.txt; mv l.txt logcat.txt
-          git init -q . && git config user.name Claude && git config user.email noreply@anthropic.com && git checkout -q -b gecici-sonuc-${{ matrix.api }} && git add -A && git commit -q -m "Deneme sonucu"
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git gecici-sonuc-${{ matrix.api }}
+          git init -q . && git config user.name Claude && git config user.email noreply@anthropic.com && git checkout -q -b gecici-sonuc-${{ matrix.paket }} && git add -A && git commit -q -m "Deneme sonucu"
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git gecici-sonuc-${{ matrix.paket }}
