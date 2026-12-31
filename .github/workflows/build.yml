@@ -147,13 +147,22 @@ jobs:
                       keyPassword System.getenv("YUKLEME_PAROLA")
                       storeType 'pkcs12'
                   }""", 1)
-          s = s.replace("minifyEnabled false", "minifyEnabled false\n            signingConfig signingConfigs.release", 1)
+          # Kod küçültme (R8): uygulama küçülür, hızlanır; Play mağaza görünürlüğü için istiyor
+          s = s.replace("minifyEnabled false", "minifyEnabled true\n            signingConfig signingConfigs.release", 1)
+          s = s.replace("proguard-android.txt", "proguard-android-optimize.txt", 1)
+          assert "minifyEnabled true" in s and "proguard-android-optimize.txt" in s
           open(p, "w").write(s)
           PY
+          cat android-ek/koruma.pro >> android/app/proguard-rules.pro
           cd android
           ./gradlew bundleRelease --no-daemon
+          # Aynı küçültülmüş kodun deneme kopyası: yalnız sayfa hata ayıklaması açık (öykünücü denemesi için, mağazaya gitmez)
+          mkdir -p ../gecici && cp app/build/outputs/bundle/release/app-release.aab ../gecici/
+          node -e 'const f="app/src/main/assets/capacitor.config.json",s=require("fs"),j=JSON.parse(s.readFileSync(f));j.android=Object.assign({},j.android,{webContentsDebuggingEnabled:true});s.writeFileSync(f,JSON.stringify(j,null,2))'
+          ./gradlew assembleRelease --no-daemon
           cd ..
-          mv android/app/build/outputs/bundle/release/app-release.aab DolmusDuragi-v${{ github.run_number }}.aab
+          mv android/app/build/outputs/apk/release/app-release.apk DENEME-kucuk-v${{ github.run_number }}.apk
+          mv gecici/app-release.aab DolmusDuragi-v${{ github.run_number }}.aab
           rm -f "$RUNNER_TEMP/yukleme.p12"
 
       - name: Sürüm sayfasına yükle
@@ -161,6 +170,8 @@ jobs:
         with:
           tag_name: v${{ github.run_number }}
           name: Sürüm ${{ github.run_number }}
+          prerelease: ${{ github.ref != 'refs/heads/main' }}
           files: |
             DolmusDuragi-v${{ github.run_number }}.apk
             DolmusDuragi-v${{ github.run_number }}.aab
+            DENEME-kucuk-v${{ github.run_number }}.apk
