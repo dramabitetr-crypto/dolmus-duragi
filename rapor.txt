@@ -1,0 +1,33 @@
+cihaz sdk_gphone64_x86_64 14 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+Starting: Intent { cmp=tv.dukkan.dolmusduragi/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.dolmusduragi/.MainActivity TotalTime: 2200 WaitTime: 2208 Complete 
+web alanı [0,136,1080,2274]
+ekran [393,778,2.75,"en","Chrome/113.0.5672.136","Baloo 2:unloaded,Baloo 2:loaded,Baloo 2:unloaded,Baloo 2:loaded"]
+reklam boyu  ödüllü hazır false
+hız [2,"kare/sn"]
+bolum1 [{"ucgen":61474,"cagri":21,"doku":4,"geo":22},3,12]
+durum çubuğu 136 [851,778,778,0]
+dokunuş [287.8210164813567,414.6874602997166,2.75,2,3] → kalan 2
+dokunuş [135.2542495096342,443.4304128690059,2.75,0,2] → kalan 1
+dokunuş [165.3161398560203,531.765455866022,2.75,1,1] → kalan 0
+dokunuş sayısı 3
+bitti mi [true,2,115]
+bolum6 [{"ucgen":109414,"cagri":31,"doku":6,"geo":24},10,40]
+bolum14 [{"ucgen":151026,"cagri":37,"doku":6,"geo":28},16,62]
+bolum33 [{"ucgen":176262,"cagri":50,"doku":6,"geo":31},29,100]
+bolum70 [{"ucgen":163744,"cagri":55,"doku":7,"geo":36},26,86]
+ödüllü hazır true
+ödüllü dokun 1015.5 202 <node index="0" text="Close" resource-id="" class="android.widget.Button" package="tv.dukkan.dolmusduragi" content-desc="" checkable="false" checked="false" cli
+ödüllü kapandı 1
+peron 5 → 6
+tam ekran kapandı 10
+devam sayısı 2
+eklentiler ["InAppReview","SystemBars","CapacitorCookies","WebView","Share","CapacitorHttp","AdMob"]
+paylaşma penceresi topResumedActivity=ActivityRecord{8c08fdc u0 com.android.intentresolver/.ChooserActivity t8}
+değerlendirme hata: Request review failed
+diğer uygulamalar ["https://play.google.com/store/apps/details?id=tv.dukkan.akilvarmi","https://play.google.com/store/apps/details?id=tv.dukkan.borckaza","https://play.google.com/store/apps/developer?id=D%C3%BCkkan+TV"]
+bağlantı açılınca topResumedActivity=ActivityRecord{81a48ea u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity t9}
+çökme 0 ANR in com.google.android.apps.nexuslauncher (com.google.android.apps.nexuslauncher/.NexusLauncherActivity)
+konsol []
+bellek TOTAL    93096    61280     8740      162   260708    53451    33473    16807
+süre 316745
