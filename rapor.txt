@@ -1,0 +1,34 @@
+cihaz sdk_gphone64_x86_64 13 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 109.0.5414.123)
+Starting: Intent { cmp=tv.dukkan.dolmusduragi/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.dolmusduragi/.MainActivity TotalTime: 1835 WaitTime: 1837 Complete 
+web alanı [0,136,1080,2274]
+ekran [393,778,2.75,"en","Chrome/109.0.5414.123","Baloo 2:unloaded,Baloo 2:loaded,Baloo 2:unloaded,Baloo 2:loaded"]
+reklam boyu  ödüllü hazır false
+hız [1,"kare/sn"]
+bolum1 [{"ucgen":61474,"cagri":21,"doku":4,"geo":21},3,12]
+durum çubuğu 0 [851,778,778,0]
+dokunuş [287.41521230550103,380.86637395149444,2.75,2,3] → kalan 2
+dokunuş [135.5457199401269,409.5551428175652,2.75,0,2] → kalan 1
+dokunuş [165.41247685729053,495.73666815013036,2.75,1,1] → kalan 0
+dokunuş sayısı 3
+bitti mi [true,2,115]
+bolum6 [{"ucgen":109414,"cagri":31,"doku":6,"geo":23},10,40]
+bolum14 [{"ucgen":151026,"cagri":37,"doku":6,"geo":27},16,62]
+bolum33 [{"ucgen":176262,"cagri":50,"doku":6,"geo":30},29,100]
+bolum70 [{"ucgen":163744,"cagri":55,"doku":7,"geo":35},26,86]
+ödüllü hazır true
+ödüllü dokun 1015.5 202 <node index="0" text="Close" resource-id="" class="android.widget.Button" package="tv.dukkan.dolmusduragi" content-desc="" checkable="false" checked="false" cli
+ödüllü kapandı 1
+peron 5 → 6
+tam ekran dokun 540 1991.5 <node index="3" text="" resource-id="dismiss-button" class="android.view.View" package="tv.dukkan.dolmusduragi" content-desc="" checkable="false" checked="false
+tam ekran kapandı 1
+devam sayısı 2
+eklentiler ["InAppReview","SystemBars","CapacitorCookies","WebView","Share","CapacitorHttp","AdMob"]
+paylaşma penceresi topResumedActivity=ActivityRecord{556cb47 u0 android/com.android.internal.app.ChooserActivity} t9}
+değerlendirme hata: Request review failed
+diğer uygulamalar ["https://play.google.com/store/apps/details?id=tv.dukkan.akilvarmi","https://play.google.com/store/apps/details?id=tv.dukkan.borckaza","https://play.google.com/store/apps/developer?id=D%C3%BCkkan+TV"]
+bağlantı açılınca topResumedActivity=ActivityRecord{e492ec6 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity} t10}
+çökme 0 0
+konsol []
+bellek TOTAL   105205    64428     7032    13297   225964    56520    45491     5959
+süre 225215
