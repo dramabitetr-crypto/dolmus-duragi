@@ -22,7 +22,7 @@ jobs:
       - name: Uygulama ve araçlar
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          gh release download v22 -R ${{ github.repository }} -p 'DENEME-*.apk' -O uygulama.apk || gh release download v22 -R ${{ github.repository }} -p '*.apk' -O uygulama.apk --clobber
+          gh release download v23 -R ${{ github.repository }} -p 'DENEME-*.apk' -O uygulama.apk
           npm i --no-save playwright@1.49 2>&1 | tail -1
       - uses: reactivecircus/android-emulator-runner@v2
         with:
