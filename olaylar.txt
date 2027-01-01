@@ -1,0 +1,6 @@
+01-01 19:32:08.363 I/am_proc_died(  519): [0,950,WebViewLoader-x86_64,-700,0]
+01-01 19:32:29.986 I/am_kill (  519): [0,3762,com.android.intentresolver,0,change com.android.intentresolver]
+01-01 19:32:30.640 I/am_kill (  519): [0,3849,com.android.nfc,0,change com.android.nfc]
+01-01 19:32:31.693 I/am_kill (  519): [0,2600,com.google.android.gm,0,change com.google.android.gm]
+01-01 19:32:34.528 I/am_kill (  519): [0,4185,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
+01-01 19:33:38.862 I/am_kill (  519): [0,4252,com.google.android.settings.intelligence,0,change com.google.android.settings.intelligence]
