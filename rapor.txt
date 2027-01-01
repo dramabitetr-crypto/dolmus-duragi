@@ -1,0 +1,17 @@
+cihaz sdk_gphone64_x86_64 14 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+Starting: Intent { cmp=tv.dukkan.dolmusduragi/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.dolmusduragi/.MainActivity TotalTime: 3384 WaitTime: 3392 Complete 
+web alanı [0,136,1080,2274]
+ekran [393,778,2.75,"en","Chrome/113.0.5672.136","Baloo 2:unloaded,Baloo 2:loaded,Baloo 2:unloaded,Baloo 2:loaded"]
+0 ["",[],false]
+1 ["61px",[["bannerAdSizeChanged",{"width":392,"height":61}],["bannerAdLoaded",{}],["bannerAdImpression",{}]],false]
+2 ["61px",[["bannerAdSizeChanged",{"width":392,"height":61}],["bannerAdLoaded",{}],["bannerAdImpression",{}]],true]
+3 ["61px",[["bannerAdSizeChanged",{"width":392,"height":61}],["bannerAdLoaded",{}],["bannerAdImpression",{}]],true]
+4 ["61px",[["bannerAdSizeChanged",{"width":392,"height":61}],["bannerAdLoaded",{}],["bannerAdImpression",{}]],true]
+5 ["61px",[["bannerAdSizeChanged",{"width":392,"height":61}],["bannerAdLoaded",{}],["bannerAdImpression",{}]],true]
+yeniden tamam
+sonuç [["bannerAdSizeChanged",{"width":0,"height":0}],["bannerAdSizeChanged",{"width":392,"height":61}],["bannerAdLoaded",{}],["bannerAdImpression",{}]]
+çökme 0 0
+konsol []
+bellek TOTAL   134946    96196    11272      221   287368    61523    44067    13929
+süre 110101
